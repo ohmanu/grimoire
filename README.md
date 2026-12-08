@@ -22,7 +22,8 @@ Junto al `.exe` se crean:
 | `covers/` | las portadas |
 | `backups/` | copias automáticas: al abrir, si hubo cambios; se guardan las 10 últimas, cada una con su `grimoire.db` y sus portadas |
 
-Si esa carpeta no admite escritura, los datos van a `%APPDATA%\com.grimoire.app`.
+Si esa carpeta no admite escritura, los datos van a `%APPDATA%\com.ohmanu.grimoire`.
+En macOS los datos van siempre a `~/Library/Application Support/com.ohmanu.grimoire/`.
 
 **Restaurar una copia:** cerrar Grimoire, copiar `grimoire.db` y `covers/`
 de la carpeta más reciente de `backups/` sobre los actuales, y volver a abrir.

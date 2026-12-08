@@ -148,7 +148,7 @@ Grimoire es una aplicación **Tauri 2**: una interfaz web (React) dentro de una 
 ### Decisiones clave
 
 - **La validación vive en el backend.** El formulario avisa mientras escribes, pero quien decide es Rust; cada guardado va en una transacción.
-- **Portable por defecto.** Los datos van junto al ejecutable; si esa carpeta no admite escritura, a `%APPDATA%\com.grimoire.app`.
+- **Portable por defecto.** Los datos van junto al ejecutable; si esa carpeta no admite escritura, a `%APPDATA%\com.ohmanu.grimoire`.
 - **Seguridad de la interfaz.** La interfaz solo puede leer archivos de la carpeta de portadas.
 - **Copias baratas.** Las copias de seguridad usan enlaces duros para las portadas: no ocupan espacio extra.
 - **No abrir lo que no entiende.** La app se niega a abrir una base de datos de una versión más nueva.
