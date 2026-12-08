@@ -33,7 +33,7 @@ carpeta más reciente de backups\\ y copia su grimoire.db y su carpeta covers\\
 aquí, sustituyendo las actuales.
 
 Si esta carpeta no admite escritura (por ejemplo, dentro de Archivos de
-programa), Grimoire guarda los datos en %APPDATA%\\com.grimoire.app.
+programa), Grimoire guarda los datos en %APPDATA%\\com.ohmanu.grimoire.
 `.replace(/\n/g, "\r\n"),
 );
 
