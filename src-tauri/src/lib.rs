@@ -14,7 +14,7 @@ use std::fs;
 use std::path::Path;
 
 use rusqlite::Connection;
-use tauri::Manager;
+use tauri::{Manager, RunEvent};
 
 use crate::error::AppResult;
 
@@ -76,6 +76,13 @@ pub fn run() {
             commands::export_books,
             commands::import_books,
         ])
-        .run(tauri::generate_context!())
-        .expect("error while running tauri application");
+        .build(tauri::generate_context!())
+        .expect("error while running tauri application")
+        .run(|app, event| {
+            if let RunEvent::Exit = event {
+                if let Some(db) = app.try_state::<commands::Db>() {
+                    db.close();
+                }
+            }
+        });
 }
